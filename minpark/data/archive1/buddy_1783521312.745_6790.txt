@@ -1,4 +1,0 @@
-Buddy
-(1.0, 1.0, 1.0, 1.0)
-res://data/avatars/buddy_1783521312.745_6790.png
-res://Lil Guys/lil guy base.png
